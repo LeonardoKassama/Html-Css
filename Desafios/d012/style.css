@@ -1,0 +1,131 @@
+@charset "UTF-8";
+
+/* Fontes */
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+
+/* Variáveis */
+:root {
+    --fonteTitulo: 'Passion One';
+    --fonteNormal: Helvetica;
+    --fonteCordel: Sriracha;
+}
+
+/* Estilização */
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.link {
+    text-decoration: none;
+    color: whitesmoke;
+    font-weight: bolder;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.estrofeDuplo {
+    height: 200vh;
+}
+
+.duplo-1 {
+    position: absolute;
+    top: 25%;
+    /* transform: translate(0%, -50%); */
+}
+
+.duplo-2 {
+    position: absolute;
+    top: 75%;
+    transform: translate(0%, -50%);
+}
+
+#estrofe2 {
+    background-image: url("imagens/background001.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+#estrofe2 p {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: whitesmoke;
+}
+
+#estrofe5 {
+    background-image: url("imagens/background002.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-attachment: fixed;
+}
+
+#estrofe5 p {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: whitesmoke;
+}
+
+
+header a:hover {
+    text-decoration: underline;
+}
+
+header {
+    background-color: black;
+    padding: 80px;
+    text-align: center;
+    color: whitesmoke;
+}
+
+header > h1 {
+    font-family: var(--fonteTitulo);
+    font-size: 6em;
+    font-weight: bold;
+    font-variant: small-caps;
+}
+
+header > p {
+    font-family: var(--fonteNormal);
+    font-size: 1.5em;
+}
+
+main {
+    max-width: 900px;
+    min-width: 320px;
+}
+
+section {
+    width: 100vw;
+    height: 100vh;
+    font-family: var(--fonteCordel);
+    /* padding: 30px 0px; */
+    position: relative;
+}
+
+section p {
+    font-size: 2em;
+    /* width: 35%; */
+    margin: 0px 40px;
+    position: absolute;
+    top: 50%;
+    transform: translate(0%, -50%);
+}
+
+footer {
+    background-color: black;
+    color: whitesmoke;
+    font-family: var(--fonteNormal);
+    text-align: center;
+    padding: 10px;
+}
